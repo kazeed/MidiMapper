@@ -18,6 +18,6 @@
 
   <ItemGroup>
     <!-- Native device I/O libraries are unnecessary for MIDI file conversion. -->
-    <PackageReference Include="Melanchall.DryWetMidi" Version="8.0.3" ExcludeAssets="build" />
+    <PackageReference Include="Melanchall.DryWetMidi" Version="9.0.0" ExcludeAssets="build" />
   </ItemGroup>
 </Project>
